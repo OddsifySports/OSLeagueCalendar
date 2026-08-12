@@ -1,0 +1,12 @@
+{
+  "name": "oddsify-league-calendar",
+  "version": "1.0.0",
+  "description": "Oddsify Sports league season calendar — MLB, NBA, NCAAB, EPL, UCL, MLS, USLC",
+  "private": true,
+  "scripts": {
+    "start": "serve -s . -l ${PORT:-3000}"
+  },
+  "dependencies": {
+    "serve": "^14.2.3"
+  }
+}
